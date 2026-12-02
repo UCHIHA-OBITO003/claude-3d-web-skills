@@ -5,10 +5,12 @@ skill here, so you can follow along and apply the same fix in your own project.
 
 ## Available now
 
-**Claude Code setup** (Part 1, comment SETUP)
-- [`SETUP-GUIDE.md`](SETUP-GUIDE.md): the setup guide, from install to a pro workflow.
-- [`claude-code-setup/`](claude-code-setup/): the same guide as a skill. It walks you through setup and can
-  configure a project for you.
+**Claude Code: Advanced Setup** (Part 1, comment SETUP)
+- [`SETUP-GUIDE.md`](SETUP-GUIDE.md): the advanced guide: CLAUDE.md, context, plan mode, permissions, rewind,
+  worktrees, skills, subagents, hooks, MCP, headless `claude -p`, status line and cost habits.
+- [`claude-code-setup/`](claude-code-setup/): the same guide as a skill, plus templates. It runs a pro setup
+  pass on your project (rules, permissions, formatter hook, /precheck, reviewer subagent) and never overwrites
+  your existing config.
 
 Install the skill:
 ```bash
@@ -16,7 +18,7 @@ git clone https://github.com/UCHIHA-OBITO003/claude-3d-web-skills.git
 cp -r claude-3d-web-skills/claude-code-setup ~/.claude/skills/
 ```
 Or download `claude-code-setup-skill.zip` from [Releases](../../releases/latest) and run
-`unzip claude-code-setup-skill.zip -d ~/.claude/skills/`. Then ask Claude Code: "how do I set up Claude Code?"
+`unzip claude-code-setup-skill.zip -d ~/.claude/skills/`. Then ask Claude Code: "do an advanced Claude Code setup for this project".
 
 ## Coming with the next episodes
 
