@@ -20,11 +20,22 @@ cp -r claude-3d-web-skills/claude-code-setup ~/.claude/skills/
 Or download `claude-code-setup-skill.zip` from [Releases](../../releases/latest) and run
 `unzip claude-code-setup-skill.zip -d ~/.claude/skills/`. Then ask Claude Code: "do an advanced Claude Code setup for this project".
 
+**3D models: from grey box to a real hero object** (Part 2, comment MODEL)
+- [`3d-scene-models/`](3d-scene-models/): load and compress a GLB (Draco/meshopt/KTX2), normalise its scale and
+  origin, a branded loader that waits for shader compile, a procedural LatheGeometry fallback when there's no
+  asset yet, a clean dispose so GPU memory is freed, and where to get free 3D models (Sketchfab, Poly Haven, Quaternius, Kenney and more) with licence tips.
+
+Install it the same way:
+```bash
+cp -r claude-3d-web-skills/3d-scene-models ~/.claude/skills/
+```
+Or download `3d-scene-models-skill.zip` from [Releases](../../releases/latest). Then ask Claude Code: "replace the
+placeholder in my three.js scene with a real hero model".
+
 ## Coming with the next episodes
 
 | Part | Skill | Comment |
 |---|---|---|
-| 2 | 3D models | MODEL |
 | 3 | Materials | MATERIAL |
 | 4 | Lighting | LIGHT |
 | 5 | Camera | CAMERA |
