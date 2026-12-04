@@ -32,6 +32,9 @@ cp -r claude-3d-web-skills/3d-scene-models ~/.claude/skills/
 Or download `3d-scene-models-skill.zip` from [Releases](../../releases/latest). Then ask Claude Code: "replace the
 placeholder in my three.js scene with a real hero model".
 
+**Limo Juice 3D site: the prompt** (juice-shop reel, any comment)
+- [`limo-juice-site/PROMPT.md`](limo-juice-site/PROMPT.md): the starter prompt for the juice-shop site, plus tips. Do the Advanced Setup above first.
+
 ## Coming with the next episodes
 
 | Part | Skill | Comment |
