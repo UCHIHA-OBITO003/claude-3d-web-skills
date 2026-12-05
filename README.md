@@ -46,6 +46,9 @@ Then ask Claude Code: "make the bottle in my three.js scene real glass with a ch
 **Limo Juice 3D site: the prompt** (juice-shop reel, any comment)
 - [`limo-juice-site/PROMPT.md`](limo-juice-site/PROMPT.md): the starter prompt for the juice-shop site, plus tips. Do the Advanced Setup above first.
 
+**AK Racing 3D site: the prompt** (racing reel, any comment)
+- [`ak-racing-site/PROMPT.md`](ak-racing-site/PROMPT.md): the starter prompt for the racing-driver site, plus tips. Do the Advanced Setup above first.
+
 ## Coming with the next episodes
 
 | Part | Skill | Comment |
